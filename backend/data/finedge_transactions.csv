@@ -1,0 +1,6 @@
+from_account,to_account,amount,type,merchant_id,merchant_category,country,city,timestamp,is_flagged
+ACC001,ACC002,50000,transfer,M001,electronics,IN,Bangalore,2026-06-12T10:00:00Z,false
+ACC002,ACC003,48000,transfer,M002,retail,IN,Chennai,2026-06-12T10:05:00Z,false
+ACC003,ACC004,47000,transfer,M003,retail,IN,Mumbai,2026-06-12T10:10:00Z,false
+ACC004,ACC001,46000,transfer,M004,retail,IN,Delhi,2026-06-12T10:15:00Z,true
+ACC010,ACC020,9000,transfer,M005,general,IN,Bangalore,2026-06-12T11:00:00Z,false
